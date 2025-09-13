@@ -1,0 +1,10 @@
+---
+
+### 📄 LICENSE
+Use a permissive license (MIT or Apache 2.0 are standard). Example:
+
+```text
+MIT License
+Copyright (c) 2025 PAEL TIE LLC
+Permission is hereby granted, free of charge, to any person obtaining a copy
+...
